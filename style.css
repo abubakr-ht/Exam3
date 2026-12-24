@@ -513,4 +513,66 @@ body {
   font-size: 16px;
   line-height: 1.65;
 }
+.part66 {
+  width: 100%;
+  background-color: #1B3764;
+  padding: 90px 40px;
+}
+
+.part67 {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.part68 {
+  max-width: 520px;
+  flex-shrink: 0;
+}
+
+.part69 {
+  color: #FFFFFF;
+  font-size: 46px;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.part70 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  margin-bottom: 24px;
+}
+
+.part71 {
+  color: #B4C7E7;
+  font-size: 18px;
+  line-height: 1.65;
+  margin-bottom: 34px;
+}
+
+.part72 {
+  display: inline-block;
+  border: 2px solid #FFCA42;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 18px 46px;
+  cursor: pointer;
+}
+
+.part73 {
+  max-width: 560px;
+  flex: 1 1 auto;
+}
+
+.part74 {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 
